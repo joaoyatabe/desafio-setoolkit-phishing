@@ -13,7 +13,7 @@ Projeto desenvolvido como parte do desafio prático de Cibersegurança da **DIO 
 ---
 
 ## Passo a Passo da Configuração no Laboratório
-(VERFICAR SE A REDE ESTA EM DA VM "Bridge adapter")
+(VERFICAR SE A REDE DA VM ESTA EM "Bridge adapter")
 1.
    ```bash
    sudo su
